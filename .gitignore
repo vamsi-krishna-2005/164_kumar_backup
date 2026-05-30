@@ -1,0 +1,89 @@
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.nemo
+*.bin
+
+# Numpy and data arrays
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# PyTorch and TensorFlow
+*.pb
+*.h5
+*.hdf5
+*.onnx
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Large directories (if they contain models/data)
+/cache/
+/data/
+/models/
+wandb/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.out
+*.txt
+out.txt
+pred.txt
+src.txt
+
+# Large git files (if any)
+.git/objects/pack/*.pack
+.git/objects/pack/*.idx
+
+# Nested git repositories
+**/.git/
+**/OpenNMT-py/.git
+
+# Large model/training directories
+contarsnative_s2tt/
+llama_finetune_s2tt/
+prosody_cascaded_ssmt/
+indic_seamless_stt/
+indic_parler_tts/
